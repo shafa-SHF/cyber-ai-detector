@@ -1,0 +1,10 @@
+Dec  4 09:00:01 prod-web-01 CRON[11204]: (root) CMD (/usr/local/bin/backup-status.sh)
+Dec  4 09:04:15 prod-web-01 sshd[11482]: Accepted publickey for deploy from 10.0.2.15 port 51204 ssh2: ED25519 SHA256:9xK2mP4qR7sT1vW3yZ5aB8cD0eF6gH2jK4lM6nO8pQ
+Dec  4 09:04:15 prod-web-01 sshd[11482]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+Dec  4 09:06:32 prod-web-01 sshd[11482]: pam_unix(sshd:session): session closed for user deploy
+Dec  4 09:12:40 prod-web-01 sshd[11619]: Accepted publickey for alice from 10.0.2.28 port 49812 ssh2: ED25519 SHA256:4aB7cD9eF1gH3jK5lM8nO0pQ2rS4tU6vW8xY0zA2bC
+Dec  4 09:12:40 prod-web-01 sshd[11619]: pam_unix(sshd:session): session opened for user alice(uid=1002) by (uid=0)
+Dec  4 09:15:00 prod-web-01 systemd[1]: Started Daily apt download activities.
+10.0.2.15 - - [04/Dec/2026:09:16:12 +0000] "GET /dashboard HTTP/1.1" 200 14210 "-" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7)"
+10.0.2.28 - - [04/Dec/2026:09:16:28 +0000] "GET /api/metrics HTTP/1.1" 200 2840 "https://app.example.com/dashboard" "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
+Dec  4 09:18:55 prod-web-01 sshd[11619]: pam_unix(sshd:session): session closed for user alice
