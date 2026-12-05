@@ -65,6 +65,7 @@ cyber-ai-detector/
 │   └── index.html             # 3-tab dark-mode SOC Threat Triage Console
 ├── tests/
 │   └── test_analyzer.py       # Offline security & SQLite unit tests
+├── .env.example               # Template environment variables file
 ├── .gitignore                 # Excludes .env, .env.*, *.db, incidents.db, caches
 └── README.md
 ```
@@ -92,7 +93,7 @@ py -3.11 -m pip install -r requirements.txt
 ```
 
 ### 4. Configure Environment Variables
-Create a `.env` file in the project root (excluded from Git via `.gitignore`):
+Copy `.env.example` to `.env` in the project root (excluded from Git via `.gitignore`) and add your key:
 
 ```env
 GEMINI_API_KEY=your_gemini_api_key_here
