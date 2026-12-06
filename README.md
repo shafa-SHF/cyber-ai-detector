@@ -8,7 +8,7 @@ CyberAI combines fast local **regex pre-filtering**, **log prompt-injection defe
 
 ## Overview & Key Capabilities
 
-![CyberAI SOC Threat Triage Console](docs/console-preview.png)
+![CyberAI SOC Threat Triage Console](console-preview.png)
 *Dark-mode SOC console featuring live KPI metric cards and three switchable workspaces: **Threat Triage**, **Audit History**, and **Attack Scenarios**.*
 
 ### Hybrid 4-Stage Security Pipeline
